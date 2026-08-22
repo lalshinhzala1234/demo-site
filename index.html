@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GT1 — The hyper-sport tourer by VELOCE</title>
+<meta name="description" content="VELOCE GT1. 999cc inline-four, 148kg wet, aluminium trellis frame.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<header class="nav">
+  <div class="nav-mark">VELOCE</div>
+  <nav class="nav-links">
+    <a href="#finishes">Paint</a>
+    <a href="#assembly">Details</a>
+    <a href="#specs">Specs</a>
+  </nav>
+  <a class="nav-cta" href="#reserve">Reserve</a>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <img class="hero-photo" src="https://images.pexels.com/photos/26551186/pexels-photo-26551186.jpeg?auto=compress&cs=tinysrgb&w=2400" alt="VELOCE GT1 sport tourer, side view">
+  <div class="hero-scrim"></div>
+
+  <header class="hero-nav-spacer"></header>
+
+  <div class="hero-copy">
+    <p class="eyebrow">GT1</p>
+    <h1 class="hero-title">
+      <span class="line">The hyper-sport</span>
+      <span class="line">tourer</span>
+      <span class="line">by VELOCE</span>
+    </h1>
+    <div class="stage-caption">
+      <span class="spec-pill">999cc I4</span>
+      <span class="spec-pill">148 kg wet</span>
+      <span class="spec-pill">204 hp</span>
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <div class="fade-in">
+      <span class="hero-label">Photographed in</span>
+      <div class="finish-name">Sage Glass Green</div>
+    </div>
+    <div class="fade-in">
+      <p class="hero-weight"><span class="hero-weight-text">Starting at</span> $14,990</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BIG TEXT ============ -->
+<section class="big-text-section" data-section="Fastest">
+  <div class="bigtext-wrapper">
+    <p class="bigtext-mark grey-line">VELOCE<span></span>GT1</p>
+    <div class="bigtext-content">
+      <span class="grey-line line-bright">the</span>
+      <span class="grey-line line-dim"><br>fastest</span>
+      <span class="grey-line line-bright"><br>hyper-sport</span>
+      <span class="grey-line line-dim"><br>999cc</span>
+      <span class="grey-line line-bright"><br>tourer
+        <svg class="arrow" width="18" height="37" viewBox="0 0 18 37" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.86.554h-3.673L.148 36.736h3.673z" fill="currentColor"></path>
+        </svg>
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINISHES / PAINT ============ -->
+<section class="finishes" id="finishes">
+  <div class="section-head">
+    <span class="section-eyebrow">01 — Paint</span>
+    <h2 class="section-title">Four paint schemes,<br>one trellis frame</h2>
+  </div>
+
+  <div class="finish-grid">
+    <button class="finish-card active" data-color="#8b978f" data-name="Sage Glass Green">
+      <span class="finish-swatch" style="background:#8b978f"></span>
+      <span class="finish-card-name">Sage Glass Green</span>
+      <span class="finish-card-hex">#8B978F</span>
+    </button>
+    <button class="finish-card" data-color="#4a4d52" data-name="Gunmetal Grey">
+      <span class="finish-swatch" style="background:#4a4d52"></span>
+      <span class="finish-card-name">Gunmetal Grey</span>
+      <span class="finish-card-hex">#4A4D52</span>
+    </button>
+    <button class="finish-card" data-color="#16171a" data-name="Stealth Black">
+      <span class="finish-swatch" style="background:#16171a"></span>
+      <span class="finish-card-name">Stealth Black</span>
+      <span class="finish-card-hex">#16171A</span>
+    </button>
+    <button class="finish-card" data-color="#eef0ee" data-name="Pearl White">
+      <span class="finish-swatch" style="background:#eef0ee; border:1px solid #d8d8d8"></span>
+      <span class="finish-card-name">Pearl White</span>
+      <span class="finish-card-hex">#EEF0EE</span>
+    </button>
+  </div>
+  <p class="finish-note">Swatches are illustrative. Photography shown in Sage Glass Green.</p>
+</section>
+
+<!-- ============ ASSEMBLY / DETAILS — sticky photo, scroll-revealed spec cards ============ -->
+<section class="assembly" id="assembly">
+  <div class="section-head">
+    <span class="section-eyebrow">02 — Engineering</span>
+    <h2 class="section-title">Every part,<br>engineered to fit</h2>
+  </div>
+
+  <div class="assembly-layout">
+    <div class="assembly-sticky-photo">
+      <img src="https://images.pexels.com/photos/26551186/pexels-photo-26551186.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="VELOCE GT1 detail">
+      <div class="assembly-progress-track"><div class="assembly-progress-fill" id="assemblyProgressFill"></div></div>
+    </div>
+
+    <div class="assembly-cards">
+      <div class="assembly-card reveal">
+        <span class="assembly-card-num">01</span>
+        <h3>Front wheel &amp; brakes</h3>
+        <p>17in forged alloy wheels with radial tyres, gripped by dual 330mm discs and radial 4-piston calipers for fade-free stopping power lap after lap.</p>
+      </div>
+      <div class="assembly-card reveal">
+        <span class="assembly-card-num">02</span>
+        <h3>Inline-four engine</h3>
+        <p>999cc, liquid-cooled, 16-valve — tuned for a linear power delivery that keeps building all the way to a 13,200rpm redline.</p>
+      </div>
+      <div class="assembly-card reveal">
+        <span class="assembly-card-num">03</span>
+        <h3>Aluminium trellis frame</h3>
+        <p>A bolt-on rear subframe keeps the chassis stiff where it matters and serviceable where it counts, shaving kilos over a cast alternative.</p>
+      </div>
+      <div class="assembly-card reveal">
+        <span class="assembly-card-num">04</span>
+        <h3>Fuel tank &amp; bodywork</h3>
+        <p>An 18-litre aluminium-shelled tank sits under a hand-finished paint scheme, shaped to tuck the rider in at speed.</p>
+      </div>
+      <div class="assembly-card reveal">
+        <span class="assembly-card-num">05</span>
+        <h3>Exhaust system</h3>
+        <p>A titanium dual-outlet muffler tucked low and tight, saving weight right where it helps cornering clearance most.</p>
+      </div>
+      <div class="assembly-card reveal">
+        <span class="assembly-card-num">06</span>
+        <h3>Suspension</h3>
+        <p>Fully adjustable upside-down forks up front and a rear monoshock, so the geometry can be dialled in for road or track.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPECS ============ -->
+<section class="specs" id="specs">
+  <div class="section-head">
+    <span class="section-eyebrow">03 — Specification</span>
+    <h2 class="section-title">Every number,<br>plainly stated</h2>
+  </div>
+
+  <div class="spec-table">
+    <div class="spec-row">
+      <span class="spec-label">Engine</span>
+      <span class="spec-value">999cc inline-four, liquid-cooled, 16-valve</span>
+    </div>
+    <div class="spec-row">
+      <span class="spec-label">Power</span>
+      <span class="spec-value">204 hp (150 kW) @ 13,200 rpm</span>
+    </div>
+    <div class="spec-row">
+      <span class="spec-label">Torque</span>
+      <span class="spec-value">113 Nm @ 11,000 rpm</span>
+    </div>
+    <div class="spec-row">
+      <span class="spec-label">Frame</span>
+      <span class="spec-value">Aluminium trellis, bolt-on rear subframe</span>
+    </div>
+    <div class="spec-row">
+      <span class="spec-label">Suspension</span>
+      <span class="spec-value">Fully adjustable USD forks · rear monoshock</span>
+    </div>
+    <div class="spec-row">
+      <span class="spec-label">Brakes</span>
+      <span class="spec-value">Dual 330mm front discs, radial 4-piston calipers</span>
+    </div>
+    <div class="spec-row">
+      <span class="spec-label">Weight</span>
+      <span class="spec-value">148 kg wet</span>
+    </div>
+    <div class="spec-row">
+      <span class="spec-label">Top speed</span>
+      <span class="spec-value">299 km/h (electronically limited)</span>
+    </div>
+    <div class="spec-row">
+      <span class="spec-label">Fuel capacity</span>
+      <span class="spec-value">18 litres</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESERVE / FOOTER ============ -->
+<section class="reserve" id="reserve">
+  <h2 class="reserve-title">Reserve the<br>GT1</h2>
+  <p class="reserve-sub">Ships in Sage Glass Green, Gunmetal Grey, Stealth Black and Pearl White. From $14,990.</p>
+  <a class="reserve-btn" href="#hero">Back to top ↑</a>
+</section>
+
+<footer class="footer">
+  <div class="footer-mark">VELOCE</div>
+  <div class="footer-links">
+    <a href="#specs">Specification</a>
+    <a href="#finishes">Paint</a>
+    <a href="#assembly">Details</a>
+  </div>
+  <div class="footer-legal">© 2026 VELOCE. Concept demo page. Photography by Hebin Antony via Pexels, used under the Pexels License.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
